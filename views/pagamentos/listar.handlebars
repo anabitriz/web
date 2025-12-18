@@ -1,0 +1,31 @@
+<h2>Pagamentos</h2>
+
+<form action="/pagamentos/criar" method="POST" class="form-medio">
+    <input type="text" name="nome" placeholder="Nome" required>
+    <input type="text" name="tipo" placeholder="tipo" required>
+    <button type="submit">Pagar</button>
+</form>
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>tipo</th>
+        
+    </tr>
+
+    {{#each pagamentos}}
+    <tr>
+        <td>{{id}}</td>
+        <td>{{nome}}</td>
+        <td>{{ipo}}</td>
+        <td>
+            <a href="/pagamentos/{{id}}">Detalhes</a>
+            <a href="/pagamentos/editar/{{id}}" class="editar">Editar</a>
+            <a href="/pagamentos/remover/{{id}}" class="deletar">Excluir</a>
+        </td>
+    </tr>
+    {{/each}}
+</table>
+
+<a href="/" class="voltar">← Voltar</a>

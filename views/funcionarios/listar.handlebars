@@ -1,0 +1,22 @@
+<h1>Funcionários</h1>
+
+<form action="/funcionarios/criar" method="post">
+  <input type="text" name="nome" placeholder="Nome do funcionário" required>
+  <button type="submit">Adicionar funcionario</button>
+</form>
+
+<hr>
+
+<h2>Lista de Funcionarios</h2>
+
+<ul>
+  {{#each servicos}}
+    <li>
+      {{this.nome}}
+      <a href="/funcionarios/editar/{{this.id}}">Editar</a>
+      <a href="/funcionarios/remover/{{this.id}}">Remover</a>
+      <a href="/funcionarios/{{this.id}}">Detalhes</a>
+
+    </li>
+  {{/each}}
+</ul>

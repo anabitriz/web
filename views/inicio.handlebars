@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Salão Bevilyn</title>
+    <style>
+         /* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ===== CORES ===== */
+:root {
+    --rosa: #ff76c8;
+    --rosa-claro: #ffd4f1;
+    --lilas: #c79bff;
+    --lilas-escuro: #9856ff;
+    --branco: #ffffff;
+    --fundo: linear-gradient(135deg, #ffd4f1, #f0d7ff);
+}
+
+/* ===== FUNDO GERAL ===== */
+body {
+    background: var(--fundo);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== CONTAINER PRINCIPAL ===== */
+.home {
+    background: var(--branco);
+    padding: 40px;
+    width: 520px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* ===== TÍTULO E SUBTÍTULO ===== */
+.home h2 {
+    font-size: 26px;
+    color: var(--lilas-escuro);
+    margin-bottom: 10px;
+}
+
+.home p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* ===== BOTÕES ===== */
+.botoes-home {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.botao {
+    display: block;
+    padding: 14px;
+    background: var(--rosa);
+    color: var(--branco);
+    font-weight: 600;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s ease;
+    border: 2px solid transparent;
+}
+
+/* HOVER */
+.botao:hover {
+    background: var(--lilas);
+    border-color: var(--rosa);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(200, 100, 255, 0.3);
+}
+
+/* ===== ANIMAÇÃO SUAVE ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <section class="home">
+        <h2>Bem-vinda ao sistema do Salão Bevilyn</h2>
+
+        <div class="botoes-home">
+            <a href="/servicos" class="botao">Serviços</a>
+            <a href="/clientes" class="botao">Clientes</a>
+            <a href="/agendamentos" class="botao">Agendamentos</a>
+            <a href="/produtos" class="botao">Produtos</a>
+            <a href="/funcionarios" class="botao">Funcionarios</a>
+            <a href="/pagamentos" class="botao">Pagamentos</a>
+        </div>
+    </section>
+</body>
+</html>

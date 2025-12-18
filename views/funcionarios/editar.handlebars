@@ -1,0 +1,9 @@
+<h2>Editar Funcionario</h2>
+
+<form action="/funcionarios/{{funcionarios.id}}" method="POST" class="form-medio">
+    <input type="text" name="nome" value="{{funcionarios.nome}}" required>
+    <input type="text" name="telefone" value="{{funcionarios.especialidade}}" required>
+    <button type="submit">Salvar</button>
+</form>
+
+<a href="/funcionarios" class="voltar">← Voltar</a>

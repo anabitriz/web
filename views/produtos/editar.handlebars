@@ -1,0 +1,17 @@
+<h1>Editar Produto</h1>
+
+<form action="/produtos/atualizar/{{produto.id}}" method="POST">
+
+    <label>Nome:</label>
+    <input type="text" name="nome" value="{{produto.nome}}" required><br><br>
+
+    <label>Preço:</label>
+    <input type="number" step="0.01" name="preco" value="{{produto.preco}}" required><br><br>
+
+    <label>Descrição:</label><br>
+    <textarea name="descricao">{{produto.descricao}}</textarea><br><br>
+
+    <button type="submit">Salvar</button>
+</form>
+
+<a href="/produtos">Voltar</a>

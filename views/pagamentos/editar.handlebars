@@ -1,0 +1,8 @@
+<h2>Editar pagamento</h2>
+
+<form action="/pagamentos/{{pagamento.id}}" method="POST" class="form-medio">
+    <input type="text" name="nome" value="{{pagamento.tipo}}" required>
+    <button type="submit">Salvar</button>
+</form>
+
+<a href="/pagamentos" class="voltar">← Voltar</a>

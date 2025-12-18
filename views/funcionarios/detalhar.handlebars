@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Detalhes do Funcionário</title>
+</head>
+
+<body>
+
+    <h1>Detalhes do Funcionário</h1>
+
+    <p><strong>ID:</strong> {{funcionario.id}}</p>
+    <p><strong>Nome:</strong> {{funcionario.nome}}</p>
+    <p><strong>Cargo:</strong> {{funcionario.cargo}}</p>
+    <p><strong>Telefone:</strong> {{funcionario.telefone}}</p>
+
+    <br>
+
+    <a href="/funcionarios/editar/{{funcionario.id}}">✏ Editar</a> |
+    <a href="/funcionarios/deletar/{{funcionario.id}}" onclick="return confirm('Excluir?')">🗑 Excluir</a>
+
+    <br><br>
+
+    <a href="/funcionarios">⬅ Voltar</a>
+
+</body>
+</html>
